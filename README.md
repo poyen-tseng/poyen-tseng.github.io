@@ -8,9 +8,9 @@
 | --- | --- |
 | 股票投資報表 | [stock-investment/index.html](stock-investment/index.html) |
 | 證券投資題庫練習 | [twse-practice/index.html](twse-practice/index.html) |
-| Cookie 傳值練習 | [02.用cookie傳遞密碼/index.html](02.用cookie傳遞密碼/index.html) |
+| Cookie 傳值練習 | [測試cookie傳遞密碼/index.html](測試cookie傳遞密碼/index.html) |
 | 財經文本情緒分析（FinDeBERTa） | [FinDeBerta文本情緒/輸入token登入.html](FinDeBerta文本情緒/輸入token登入.html) |
-| JYZ 200 天 | [JYZ 200 天/index.html](JYZ%20200%20天/index.html) |
+| GYZ-200-days | [GYZ-200-days/index.html](GYZ-200-days/index.html) |
 
 ## 股票投資報表
 
